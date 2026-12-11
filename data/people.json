@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "conrad-borchers",
+    "name": "Conrad Borchers",
+    "role": "Principal Investigator",
+    "affiliation": "Assistant Professor · Vanderbilt University",
+    "bio": [
+      "Conrad Borchers is an assistant professor in the Department of Leadership, Policy, and Organizations and the College of Connected Computing at Vanderbilt University. His research focuses on intelligent systems that support student success, persistence, and self-regulated learning through human-centered design, learning analytics, and artificial intelligence. He develops adaptive learning technologies with educators and schools and studies how personal, contextual, and technological factors shape educational outcomes across K–12 and higher education. Borchers holds a PhD in Human-Computer Interaction from Carnegie Mellon University, an MSc in Social Data Science from the University of Oxford, and a BSc in Psychology from the University of Tübingen."
+    ],
+    "interests": [
+      "Student persistence",
+      "AI & adaptive learning",
+      "Higher education pathways"
+    ],
+    "links": [
+      {
+        "label": "Personal Website",
+        "url": "https://cborchers.com/"
+      }
+    ],
+    "photo": "conrad-borchers.jpg",
+    "photo_alt": "Conrad Borchers, LAPS Principal Investigator",
+    "card": {
+      "role": "Principal Investigator",
+      "alt": "Conrad Borchers, Principal Investigator",
+      "button": "Meet Conrad",
+      "class": "lp-team-conrad"
+    }
+  },
+  {
+    "slug": "xiaoshan-huang",
+    "name": "Xiaoshan Huang",
+    "role": "Postdoctoral Scholar",
+    "affiliation": "Learning Scientist · Vanderbilt University",
+    "bio": [
+      "Xiaoshan is a learning scientist and postdoctoral scholar at Vanderbilt’s LAPS Lab, focusing on AI for education. Her current research centers on motivation and technology-enhanced instruction, especially in building autonomous agents for optimizing learning experiences. She obtained her PhD in Educational Psychology from McGill University and has received support from the Fonds de recherche du Québec - Société et culture (FRQSC) and the Herschel and Christine Victor Fellowship. In her spare time, she enjoys Pilates and exploring nature through diving, hiking, and other outdoor activities."
+    ],
+    "interests": [
+      "AI for education",
+      "Motivation",
+      "Technology-enhanced instruction"
+    ],
+    "links": [
+      {
+        "label": "Personal Website",
+        "url": "https://katherine-huang.github.io/"
+      }
+    ],
+    "photo": "xiaoshan-huang.webp",
+    "photo_alt": "Xiaoshan Huang, LAPS Postdoctoral Scholar",
+    "square_photo": true,
+    "portrait_style": "--portrait-position:56% 30%;",
+    "card": {
+      "role": "Postdoctoral Scholar",
+      "alt": "Xiaoshan Huang, Postdoctoral Scholar",
+      "button": "Meet Xiaoshan",
+      "class": "lp-team-xiaoshan"
+    }
+  },
+  {
+    "slug": "jasmine-zhang",
+    "name": "Jasmine Zhang",
+    "role": "PhD Student",
+    "affiliation": "Peabody College · Vanderbilt University",
+    "bio": [
+      "Jasmine is a PhD student in the Department of Leadership, Policy, and Organizations at Peabody College. She applies educational data mining and quantitative methods to large datasets to support student engagement and outcomes. Before joining Vanderbilt, she worked as a high school teacher, higher education staff, and policy analyst at the state government."
+    ],
+    "interests": [
+      "Educational data mining",
+      "Quantitative methods",
+      "Student engagement"
+    ],
+    "links": [],
+    "photo": "jasmine-zhang.webp",
+    "photo_alt": "Jasmine Zhang, LAPS PhD Student",
+    "portrait_style": "--portrait-zoom:1.06;",
+    "card": {
+      "role": "PhD Student",
+      "alt": "Jasmine Zhang, PhD Student",
+      "button": "Meet Jasmine",
+      "class": "lp-team-jasmine"
+    }
+  },
+  {
+    "slug": "tonci-yason-rafael",
+    "name": "Tonci Yason Rafael",
+    "role": "Graduate Research Assistant",
+    "affiliation": "Master’s Student · Peabody College",
+    "bio": [
+      "Tonci Yason Rafael is a master’s student in Innovative Design and Technology in Education at Vanderbilt University’s Peabody College and a graduate research assistant in the LAPS Lab. His interests include AI-supported learning, learning analytics, computational thinking, and equitable educational technology. At LAPS, he studies screen-time and device-use policies across Tennessee K–12 school districts with Professor Conrad Borchers. He plans to pursue an independent study with Professor Borchers in spring 2027. Before Vanderbilt, he spent more than six years as an elementary educator in Indonesia, teaching computing, coding, and digital literacy. He is an LPDP Scholar and a co-initiator of Providea Harapan Indonesia."
+    ],
+    "interests": [
+      "AI-supported learning",
+      "Learning analytics",
+      "Computing education"
+    ],
+    "links": [
+      {
+        "label": "Personal Website",
+        "url": "https://digital-portfolio.toncirafael.chatgpt.site/"
+      }
+    ],
+    "photo": "tonci-yason-rafael.webp",
+    "photo_alt": "Tonci Yason Rafael wearing an Indonesian batik shirt",
+    "square_photo": true,
+    "portrait_style": "--portrait-position:50% 48%; --portrait-zoom:1.55;",
+    "card": {
+      "role": "Graduate Research Assistant",
+      "alt": "Tonci Yason Rafael, Graduate Research Assistant",
+      "button": "Meet Tonci",
+      "class": "lp-team-tonci"
+    }
+  },
+  {
+    "slug": "harshita-ahuja",
+    "name": "Harshita Ahuja",
+    "role": "Graduate Research Assistant",
+    "affiliation": "MS in Data Science · Vanderbilt University",
+    "bio": [
+      "Harshita Ahuja is a research assistant at Vanderbilt University who graduated with an MS in Data Science in May 2026. Her research interests are in using AI and data to understand how classroom and tutoring talk relates to student effort, and in how well machine learning models hold up when they are tested."
+    ],
+    "interests": [
+      "Classroom and tutoring talk",
+      "Student effort",
+      "Machine learning model evaluation"
+    ],
+    "links": [],
+    "photo": "harshita-ahuja.webp",
+    "photo_alt": "Harshita Ahuja outdoors overlooking the Hollywood Hills",
+    "portrait_style": "--portrait-position:100% 60%; --portrait-zoom:2.8; --portrait-origin:100% 73%;",
+    "card": {
+      "role": "Graduate Research Assistant",
+      "alt": "Harshita Ahuja, Graduate Research Assistant",
+      "button": "Meet Harshita",
+      "class": "lp-team-harshita"
+    }
+  },
+  {
+    "slug": "zuzanna-szul",
+    "name": "Zuzanna Szul",
+    "role": "Undergraduate Research Assistant",
+    "affiliation": "Computer Science and Mathematics · Vanderbilt University",
+    "bio": [
+      "Zuzanna is a junior studying Computer Science and Mathematics originally from Warsaw, Poland. Her research interests include machine learning, natural language processing, and developing computational methods to quantify scaffolding in tutoring sessions. She is particularly interested in how AI and data analysis can be used to better understand the ways in which students learn. In her free time, Zuzanna enjoys dancing and traveling."
+    ],
+    "interests": [
+      "Machine learning",
+      "Natural language processing",
+      "Scaffolding in tutoring"
+    ],
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/zuzanna-szul/"
+      }
+    ],
+    "photo": "zuzanna-szul.webp",
+    "photo_alt": "Headshot of Zuzanna Szul",
+    "portrait_style": "--portrait-zoom:1.1;",
+    "card": {
+      "role": "Undergraduate Research Assistant",
+      "alt": "Zuzanna Szul, Undergraduate Research Assistant",
+      "button": "Meet Zuzanna",
+      "class": "lp-team-zuzanna"
+    }
+  },
+  {
+    "slug": "junwon-seo",
+    "name": "Junwon Seo",
+    "role": "Undergraduate Research Assistant",
+    "affiliation": "Computer Science and Applied Mathematics · Vanderbilt University",
+    "bio": [
+      "Junwon Seo is an undergraduate student at Vanderbilt University pursuing a double major in Computer Science and Applied Mathematics. His research interests include artificial intelligence and machine learning. Originally from South Korea, he recently completed his military service as a K21 infantry fighting vehicle gunner in an armored search battalion and enjoys weightlifting in his free time."
+    ],
+    "interests": [
+      "Artificial intelligence",
+      "Machine learning"
+    ],
+    "links": [],
+    "photo": "junwon-seo.webp",
+    "photo_alt": "Junwon Seo, LAPS Undergraduate Research Assistant",
+    "card": {
+      "role": "Undergraduate Research Assistant",
+      "alt": "Junwon Seo, Undergraduate Research Assistant",
+      "button": "Meet Junwon",
+      "class": "lp-team-junwon"
+    }
+  }
+]

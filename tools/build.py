@@ -4,6 +4,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import json
 from lxml import etree, html
+from people import load_people, profile_section, team_card
 
 ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / "docs"
@@ -16,17 +17,36 @@ RESEARCH_ART = {
     "higher-education": "higher-education-pathways.webp",
 }
 
+def add_people(main, slug):
+    """Insert the member profiles or homepage cards generated from data/people.json."""
+    people = load_people()
+    if slug == "people":
+        placeholder = main.xpath('.//*[@id="lab-members"]')[0]
+        parent = placeholder.getparent()
+        position = parent.index(placeholder)
+        parent.remove(placeholder)
+        for i, person in enumerate(people):
+            parent.insert(position + i, html.fragment_fromstring(profile_section(person, i)))
+    else:
+        marquee = main.xpath('.//div[contains(@class,"lp-team-marquee")]')[0]
+        marquee.set("style", f"--n:{len(people)}")
+        for i, person in enumerate(people):
+            marquee.append(html.fragment_fromstring(team_card(person, i)))
+
 def build(slug, label):
     prefix = "./" if slug == "home" else "../"
     content = html.fromstring((ROOT / f"wordpress/pages/{slug}.html").read_text())
     main = content if content.tag == "main" else content.xpath(".//main")[0]
     for comment in main.xpath(".//comment()"):
         comment.drop_tree()
+    if slug in ("people", "home"):
+        add_people(main, slug)
     for a in main.xpath(".//a[starts-with(@href,'/')]"):
         a.set("href", prefix + a.get("href").lstrip("/"))
     for img in main.xpath(".//img[@src]"):
         original = img.get("src")
-        name = MEDIA[unquote(urlsplit(original).path.rsplit("/", 1)[-1])]
+        filename = unquote(urlsplit(original).path.rsplit("/", 1)[-1])
+        name = MEDIA.get(filename, filename)
         if not (DEST / "assets/media" / name).is_file():
             raise FileNotFoundError(f"Missing website image: {name}")
         img.set("src", prefix + "assets/media/" + name)

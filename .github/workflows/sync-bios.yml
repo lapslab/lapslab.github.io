@@ -1,0 +1,67 @@
+name: Sync member bios from the form
+
+# Checks the "Bio & Photo Submission" form responses once a day and opens a
+# pull request when there are new ones. Nothing goes live until the pull
+# request is reviewed and merged.
+on:
+  schedule:
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency: sync-bios
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Read new form responses
+        env:
+          SHEET_CSV_URL: ${{ vars.SHEET_CSV_URL }}
+          SUMMARY_FILE: ${{ runner.temp }}/summary.md
+        run: python tools/sync_form.py
+      - name: Rebuild the site
+        run: python tools/build.py
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SUMMARY_FILE: ${{ runner.temp }}/summary.md
+        run: |
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then
+            echo "Nothing to update."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C form-sync
+          git add -A
+          git commit -m "Update member bios from form responses"
+          git push --force origin form-sync
+          body="$(cat "$SUMMARY_FILE")
+
+          Please check spelling and add research interests before merging. The site updates once this is merged."
+          if [ -n "$(gh pr list --head form-sync --state open --json number --jq '.[].number')" ]; then
+            gh pr edit form-sync --body "$body"
+          elif ! gh pr create --base main --head form-sync --title "Member bio updates from the form" --body "$body"; then
+            # The organization may not let workflows open pull requests. Post an issue
+            # with a link that opens the pull request in one click instead.
+            link="${{ github.server_url }}/${{ github.repository }}/compare/main...form-sync?expand=1"
+            issue_body="New form responses are ready on the \`form-sync\` branch. [Open the pull request]($link), review it and merge it to publish.
+
+          $body"
+            issue="$(gh issue list --state open --search 'in:title "Member bio updates from the form"' --json number --jq '.[0].number')"
+            if [ -n "$issue" ]; then
+              gh issue comment "$issue" --body "$issue_body"
+            else
+              gh issue create --title "Member bio updates from the form" --body "$issue_body"
+            fi
+          fi
