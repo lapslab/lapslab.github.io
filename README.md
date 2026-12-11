@@ -4,13 +4,13 @@
 
 ## Preview
 
-### [Open the LAPS Vanderbilt HTML website](https://tonci213.github.io/LAPSVanderbilt/)
+### [Open the LAPS Vanderbilt HTML website](https://lapslab.github.io/)
 
-[![Preview of the LAPS Vanderbilt website — click to open the live HTML](media/homepage-preview.webp)](https://tonci213.github.io/LAPSVanderbilt/)
+[![Preview of the LAPS Vanderbilt website — click to open the live HTML](media/homepage-preview.webp)](https://lapslab.github.io/)
 
 Click the image or the link above to explore Home, Research, People, News, and Contact.
 
-[**Download the offline HTML**](https://github.com/Tonci213/LAPSVanderbilt/raw/refs/heads/main/LAPS-Lab.html)
+[**Download the offline HTML**](https://github.com/lapslab/lapslab.github.io/raw/refs/heads/main/LAPS-Lab.html)
 
 ## Project files
 
