@@ -11,6 +11,7 @@ PEOPLE_FILE = ROOT / "data/people.json"
 ROLE_ORDER = [
     ("principal investigator", 0),
     ("postdoc", 1),
+    ("research associate", 1),
     ("phd", 2),
     ("ph.d", 2),
     ("graduate", 3),

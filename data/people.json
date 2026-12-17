@@ -58,6 +58,35 @@
     }
   },
   {
+    "slug": "rachael-shivam",
+    "name": "Rachael Shivam",
+    "role": "Research Associate",
+    "affiliation": "Human-Centered Design · Vanderbilt University",
+    "bio": [
+      "Rachael is a Research Associate whose research interests include human-centered design for educational technology. She focuses on how AI can be used to support teachers and students, with an emphasis on motivation, goal setting, and engagement. She holds a Master of Human-Computer Interaction from Carnegie Mellon University."
+    ],
+    "interests": [
+      "Human-centered design",
+      "AI for teachers and students",
+      "Motivation and engagement"
+    ],
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rachaelshivam/"
+      }
+    ],
+    "photo": "rachael-shivam.webp",
+    "photo_alt": "Rachael Shivam, LAPS Research Associate",
+    "card": {
+      "role": "Research Associate",
+      "alt": "Rachael Shivam, Research Associate",
+      "button": "Meet Rachael",
+      "class": "lp-team-rachael"
+    },
+    "square_photo": true
+  },
+  {
     "slug": "jasmine-zhang",
     "name": "Jasmine Zhang",
     "role": "PhD Student",
@@ -185,5 +214,28 @@
       "button": "Meet Junwon",
       "class": "lp-team-junwon"
     }
+  },
+  {
+    "slug": "alina-xue",
+    "name": "Alina Xue",
+    "role": "Undergraduate Research Assistant",
+    "affiliation": "Computer Science · Vanderbilt University",
+    "bio": [
+      "Alina Xue is an undergraduate at Vanderbilt University, majoring in Computer Science with a minor in Data Science. Her research interests lie at the intersection of human-computer interaction and learning analytics. She can chop onions without shedding a single tear."
+    ],
+    "interests": [
+      "Human-computer interaction",
+      "Learning analytics"
+    ],
+    "links": [],
+    "photo": "alina-xue.webp",
+    "photo_alt": "Alina Xue, LAPS Undergraduate Research Assistant",
+    "card": {
+      "role": "Undergraduate Research Assistant",
+      "alt": "Alina Xue, Undergraduate Research Assistant",
+      "button": "Meet Alina",
+      "class": "lp-team-alina"
+    },
+    "portrait_style": "--portrait-position:50% 45%; --portrait-zoom:1.25;"
   }
 ]
